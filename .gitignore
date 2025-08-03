@@ -1,0 +1,79 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor Files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Development Files
+node_modules/
+*.log
+*.tmp
+*.temp
+.env
+.env.local
+
+# Claude Code Specific
+.claude/
+*.claude-temp
+
+# Testing and Development
+test-results/
+coverage/
+.nyc_output/
+*.test.md
+*.dev.md
+
+# Backup Files
+backup/
+*.backup
+*.bak
+*.orig
+
+# Documentation Build
+docs/_build/
+docs/site/
+*.pdf
+
+# Local Development
+local/
+dev/
+development/
+staging/
+
+# Archive Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# IDE Files
+*.iml
+.project
+.classpath
+.settings/
+
+# OS Generated
+desktop.ini
+$RECYCLE.BIN/
+
+# Claude Code Agent Development
+*-dev.md
+*-test.md
+*.development
+*.staging
+
+# Local Configuration
+config.local.*
+settings.local.*

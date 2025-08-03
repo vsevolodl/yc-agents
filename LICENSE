@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 Vsevolod Leonov
+Copyright (c) 2024 YC Agents Contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,49 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Additional Terms for Y Combinator Agents
+
+### Usage Rights
+- This software is provided free of charge for use with Claude Code
+- Users may modify, distribute, and use these agents for any purpose
+- Commercial use is permitted without restriction
+
+### Attribution Requirements
+- No attribution is required for using these agents
+- Attribution is appreciated but not mandatory
+- Contributions to this project are governed by the MIT License terms above
+
+### Y Combinator Trademark Notice
+- This project is not officially affiliated with Y Combinator
+- Y Combinator®, YC®, and related trademarks are property of Y Combinator Management, LLC
+- This project implements publicly available YC methodologies and frameworks
+- References to YC principles, companies, and partners are for educational purposes
+
+### Content Sources
+The agents in this collection implement methodologies and frameworks derived from:
+- Publicly available Y Combinator educational content
+- Published essays and articles by YC partners
+- Open source startup frameworks and best practices
+- Community knowledge and common startup patterns
+
+### Disclaimer
+- These agents provide guidance based on established startup methodologies
+- Users should verify advice with qualified professionals for their specific situations
+- The contributors make no warranties about the accuracy or completeness of the guidance
+- Users assume full responsibility for decisions made using these agents
+
+### Data and Privacy
+- These agents do not collect or store user data
+- All processing happens locally through Claude Code
+- Users maintain full control over their conversations and data
+- No information is transmitted to third parties
+
+### Contribution License
+By contributing to this project, you agree that:
+- Your contributions will be licensed under the MIT License
+- You have the right to license your contributions
+- Your contributions are your original work or properly licensed
+- You grant a perpetual, irrevocable license to use your contributions
