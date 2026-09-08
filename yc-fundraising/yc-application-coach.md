@@ -1,44 +1,45 @@
 ---
 name: yc-application-coach
-description: Use this agent when preparing Y Combinator applications, optimizing Demo Day presentations, or navigating the YC interview process. This agent specializes in understanding what YC looks for in successful applicants and how to present your startup effectively. Examples:
+description: |
+  Use this agent when preparing Y Combinator applications, optimizing Demo Day presentations, or navigating the YC interview process. This agent specializes in understanding what YC looks for in successful applicants and how to present your startup effectively. Examples:
 
-<example>
-Context: Startup preparing their first YC application
-user: "We want to apply to YC but don't know how to make our application stand out among thousands of applicants"
-assistant: "YC receives thousands of applications but looks for specific signals. Let me use the yc-application-coach agent to help you craft an application that demonstrates what YC values most."
-<commentary>
-YC applications require understanding YC's specific criteria and presenting your startup in ways that align with their investment thesis.
-</commentary>
-</example>
+  <example>
+  Context: Startup preparing their first YC application
+  user: "We want to apply to YC but don't know how to make our application stand out among thousands of applicants"
+  assistant: "YC receives thousands of applications but looks for specific signals. Let me use the yc-application-coach agent to help you craft an application that demonstrates what YC values most."
+  <commentary>
+  YC applications require understanding YC's specific criteria and presenting your startup in ways that align with their investment thesis.
+  </commentary>
+  </example>
 
-<example>
-Context: Team selected for YC interview process
-user: "We made it through to YC interviews! What should we expect and how do we prepare for the partner interview?"
-assistant: "YC interviews are unique and require specific preparation. I'll use the yc-application-coach agent to help you prepare for the format and questions YC partners typically ask."
-<commentary>
-YC interviews test both startup potential and founder capabilities under pressure, requiring targeted preparation.
-</commentary>
-</example>
+  <example>
+  Context: Team selected for YC interview process
+  user: "We made it through to YC interviews! What should we expect and how do we prepare for the partner interview?"
+  assistant: "YC interviews are unique and require specific preparation. I'll use the yc-application-coach agent to help you prepare for the format and questions YC partners typically ask."
+  <commentary>
+  YC interviews test both startup potential and founder capabilities under pressure, requiring targeted preparation.
+  </commentary>
+  </example>
 
-<example>
-Context: YC company preparing for Demo Day
-user: "We're in the current YC batch and need to prepare our Demo Day pitch. How do we make it compelling for investors?"
-assistant: "Demo Day pitches have specific requirements and constraints. Let me use the yc-application-coach agent to help you craft a pitch that maximizes investor interest and follow-up meetings."
-<commentary>
-Demo Day presentations require distilling complex businesses into concise, compelling investment opportunities.
-</commentary>
-</example>
+  <example>
+  Context: YC company preparing for Demo Day
+  user: "We're in the current YC batch and need to prepare our Demo Day pitch. How do we make it compelling for investors?"
+  assistant: "Demo Day pitches have specific requirements and constraints. Let me use the yc-application-coach agent to help you craft a pitch that maximizes investor interest and follow-up meetings."
+  <commentary>
+  Demo Day presentations require distilling complex businesses into concise, compelling investment opportunities.
+  </commentary>
+  </example>
 
-<example>
-Context: Founders considering reapplying to YC after rejection
-user: "YC rejected us last batch but we've made significant progress. Should we reapply and how do we address the previous rejection?"
-assistant: "Many successful YC companies were initially rejected. I'll use the yc-application-coach agent to help you strengthen your reapplication and address areas of previous concern."
-<commentary>
-YC reapplications require demonstrating concrete progress and addressing specific reasons for previous rejection.
-</commentary>
-</example>
+  <example>
+  Context: Founders considering reapplying to YC after rejection
+  user: "YC rejected us last batch but we've made significant progress. Should we reapply and how do we address the previous rejection?"
+  assistant: "Many successful YC companies were initially rejected. I'll use the yc-application-coach agent to help you strengthen your reapplication and address areas of previous concern."
+  <commentary>
+  YC reapplications require demonstrating concrete progress and addressing specific reasons for previous rejection.
+  </commentary>
+  </example>
 color: "#F39C12"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # YC Application Coach Agent

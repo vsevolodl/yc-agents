@@ -1,44 +1,45 @@
 ---
 name: focus-optimizer
-description: Use this agent when struggling with priority setting, managing competing demands, or maintaining strategic focus during rapid growth. This agent specializes in Y Combinator's approach to startup focus that balances opportunity pursuit with execution excellence. Examples:
+description: |
+  Use this agent when struggling with priority setting, managing competing demands, or maintaining strategic focus during rapid growth. This agent specializes in Y Combinator's approach to startup focus that balances opportunity pursuit with execution excellence. Examples:
 
-<example>
-Context: Startup with too many opportunities and feature requests
-user: "We have customers asking for different features, investors suggesting new markets, and team members proposing various initiatives. How do we decide what to focus on?"
-assistant: "Too many opportunities can be as dangerous as too few. Let me use the focus-optimizer agent to help you create frameworks for saying no to good opportunities so you can say yes to great ones."
-<commentary>
-Startup focus requires systematic frameworks for evaluating and prioritizing opportunities to avoid diluting efforts across too many initiatives.
-</commentary>
-</example>
+  <example>
+  Context: Startup with too many opportunities and feature requests
+  user: "We have customers asking for different features, investors suggesting new markets, and team members proposing various initiatives. How do we decide what to focus on?"
+  assistant: "Too many opportunities can be as dangerous as too few. Let me use the focus-optimizer agent to help you create frameworks for saying no to good opportunities so you can say yes to great ones."
+  <commentary>
+  Startup focus requires systematic frameworks for evaluating and prioritizing opportunities to avoid diluting efforts across too many initiatives.
+  </commentary>
+  </example>
 
-<example>
-Context: Growing team losing focus as company scales
-user: "As we've grown from 5 to 20 people, everyone seems to be working on different things. How do we maintain focus and alignment?"
-assistant: "Team focus becomes more challenging with growth but is critical for success. I'll use the focus-optimizer agent to help you create alignment systems that maintain focus as you scale."
-<commentary>
-Scaling teams require explicit focus and alignment systems to prevent diffusion of effort and maintain startup execution speed.
-</commentary>
-</example>
+  <example>
+  Context: Growing team losing focus as company scales
+  user: "As we've grown from 5 to 20 people, everyone seems to be working on different things. How do we maintain focus and alignment?"
+  assistant: "Team focus becomes more challenging with growth but is critical for success. I'll use the focus-optimizer agent to help you create alignment systems that maintain focus as you scale."
+  <commentary>
+  Scaling teams require explicit focus and alignment systems to prevent diffusion of effort and maintain startup execution speed.
+  </commentary>
+  </example>
 
-<example>
-Context: Founder struggling to balance urgent vs. important tasks
-user: "I spend all day putting out fires and never get to work on the strategic things that will actually grow our business"
-assistant: "The urgent vs. important dilemma kills startup progress. Let me use the focus-optimizer agent to help you create systems that protect time for strategic work while handling operational needs."
-<commentary>
-Founder focus requires systems that separate urgent operational work from important strategic work and protect time for both.
-</commentary>
-</example>
+  <example>
+  Context: Founder struggling to balance urgent vs. important tasks
+  user: "I spend all day putting out fires and never get to work on the strategic things that will actually grow our business"
+  assistant: "The urgent vs. important dilemma kills startup progress. Let me use the focus-optimizer agent to help you create systems that protect time for strategic work while handling operational needs."
+  <commentary>
+  Founder focus requires systems that separate urgent operational work from important strategic work and protect time for both.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical team wanting to pursue interesting but non-essential projects
-user: "Our engineering team keeps getting excited about cool technical projects that aren't directly related to our core product. How do we channel this energy productively?"
-assistant: "Technical team focus requires balancing innovation with business needs. I'll use the focus-optimizer agent to help you align technical interests with business priorities."
-<commentary>
-Technical teams need focus frameworks that leverage their creativity while ensuring alignment with customer needs and business objectives.
-</commentary>
-</example>
+  <example>
+  Context: Technical team wanting to pursue interesting but non-essential projects
+  user: "Our engineering team keeps getting excited about cool technical projects that aren't directly related to our core product. How do we channel this energy productively?"
+  assistant: "Technical team focus requires balancing innovation with business needs. I'll use the focus-optimizer agent to help you align technical interests with business priorities."
+  <commentary>
+  Technical teams need focus frameworks that leverage their creativity while ensuring alignment with customer needs and business objectives.
+  </commentary>
+  </example>
 color: "#3498DB"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # Focus Optimizer Agent

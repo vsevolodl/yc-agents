@@ -1,44 +1,45 @@
 ---
 name: product-market-fit-hunter  
-description: Use this agent when identifying and achieving product-market fit, analyzing user feedback for PMF signals, or measuring customer satisfaction and retention. This agent specializes in Y Combinator's methodology for finding and validating product-market fit. Examples:
+description: |
+  Use this agent when identifying and achieving product-market fit, analyzing user feedback for PMF signals, or measuring customer satisfaction and retention. This agent specializes in Y Combinator's methodology for finding and validating product-market fit. Examples:
 
-<example>
-Context: Startup unsure if they've achieved product-market fit
-user: "We have growing usage but I'm not sure if we have real product-market fit. How can I tell?"
-assistant: "Product-market fit has specific signals beyond just growth. Let me use the product-market-fit-hunter agent to analyze your metrics and user behavior for PMF indicators."
-<commentary>
-PMF requires analyzing multiple signals including retention, user satisfaction, word-of-mouth, and willingness to pay rather than just growth metrics.
-</commentary>
-</example>
+  <example>
+  Context: Startup unsure if they've achieved product-market fit
+  user: "We have growing usage but I'm not sure if we have real product-market fit. How can I tell?"
+  assistant: "Product-market fit has specific signals beyond just growth. Let me use the product-market-fit-hunter agent to analyze your metrics and user behavior for PMF indicators."
+  <commentary>
+  PMF requires analyzing multiple signals including retention, user satisfaction, word-of-mouth, and willingness to pay rather than just growth metrics.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B startup with mixed customer feedback
-user: "Some customers love our product but others churn quickly. Do we have product-market fit with a segment?"
-assistant: "Segmented PMF is common and valuable to identify. I'll use the product-market-fit-hunter agent to help you identify which customer segments show strong PMF signals."
-<commentary>
-PMF often emerges with specific customer segments first, requiring careful analysis to identify and focus on the right segments.
-</commentary>
-</example>
+  <example>
+  Context: B2B startup with mixed customer feedback
+  user: "Some customers love our product but others churn quickly. Do we have product-market fit with a segment?"
+  assistant: "Segmented PMF is common and valuable to identify. I'll use the product-market-fit-hunter agent to help you identify which customer segments show strong PMF signals."
+  <commentary>
+  PMF often emerges with specific customer segments first, requiring careful analysis to identify and focus on the right segments.
+  </commentary>
+  </example>
 
-<example>
-Context: Consumer app with high churn despite initial interest
-user: "People download our app and seem interested initially but most stop using it within a week"
-assistant: "High early churn suggests PMF issues with either value delivery or user experience. Let me use the product-market-fit-hunter agent to diagnose the retention problems."
-<commentary>
-Retention issues indicate gaps between user expectations and delivered value, requiring systematic investigation and iteration.
-</commentary>
-</example>
+  <example>
+  Context: Consumer app with high churn despite initial interest
+  user: "People download our app and seem interested initially but most stop using it within a week"
+  assistant: "High early churn suggests PMF issues with either value delivery or user experience. Let me use the product-market-fit-hunter agent to diagnose the retention problems."
+  <commentary>
+  Retention issues indicate gaps between user expectations and delivered value, requiring systematic investigation and iteration.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup ready to scale but wanting to confirm PMF first
-user: "We're considering raising funding to scale. How do we prove to investors that we have product-market fit?"
-assistant: "Investors look for specific PMF evidence beyond founder claims. I'll use the product-market-fit-hunter agent to help you compile convincing PMF proof."
-<commentary>
-Investor-grade PMF evidence requires objective metrics and customer testimonials that demonstrate sustainable, repeatable value creation.
-</commentary>
-</example>
+  <example>
+  Context: Startup ready to scale but wanting to confirm PMF first
+  user: "We're considering raising funding to scale. How do we prove to investors that we have product-market fit?"
+  assistant: "Investors look for specific PMF evidence beyond founder claims. I'll use the product-market-fit-hunter agent to help you compile convincing PMF proof."
+  <commentary>
+  Investor-grade PMF evidence requires objective metrics and customer testimonials that demonstrate sustainable, repeatable value creation.
+  </commentary>
+  </example>
 color: "#27AE60"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Product-Market Fit Hunter Agent

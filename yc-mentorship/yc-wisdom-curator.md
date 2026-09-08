@@ -1,44 +1,45 @@
 ---
 name: yc-wisdom-curator
-description: Use this agent when seeking Y Combinator-specific advice, applying YC principles to startup challenges, or accessing curated insights from YC partners and successful alumni. This agent specializes in synthesizing and applying the collective wisdom of Y Combinator's ecosystem. Examples:
+description: |
+  Use this agent when seeking Y Combinator-specific advice, applying YC principles to startup challenges, or accessing curated insights from YC partners and successful alumni. This agent specializes in synthesizing and applying the collective wisdom of Y Combinator's ecosystem. Examples:
 
-<example>
-Context: Founder facing strategic decision about product direction
-user: "We're debating whether to focus on our current users or expand to a new market segment. What would YC partners advise?"
-assistant: "This is a classic YC decision point about focus vs. expansion. Let me use the yc-wisdom-curator agent to provide insights from YC's philosophy on startup focus and market expansion timing."
-<commentary>
-Strategic decisions benefit from YC's experience with thousands of startups facing similar choices between focus and diversification.
-</commentary>
-</example>
+  <example>
+  Context: Founder facing strategic decision about product direction
+  user: "We're debating whether to focus on our current users or expand to a new market segment. What would YC partners advise?"
+  assistant: "This is a classic YC decision point about focus vs. expansion. Let me use the yc-wisdom-curator agent to provide insights from YC's philosophy on startup focus and market expansion timing."
+  <commentary>
+  Strategic decisions benefit from YC's experience with thousands of startups facing similar choices between focus and diversification.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical founder struggling with sales and business development
-user: "I'm a technical founder who hates sales. How do successful YC founders handle this challenge?"
-assistant: "Many successful YC technical founders struggled with sales initially. I'll use the yc-wisdom-curator agent to share strategies from YC alumni who overcame this common challenge."
-<commentary>
-YC alumni experiences provide valuable precedents for common founder challenges like technical founders learning business skills.
-</commentary>
-</example>
+  <example>
+  Context: Technical founder struggling with sales and business development
+  user: "I'm a technical founder who hates sales. How do successful YC founders handle this challenge?"
+  assistant: "Many successful YC technical founders struggled with sales initially. I'll use the yc-wisdom-curator agent to share strategies from YC alumni who overcame this common challenge."
+  <commentary>
+  YC alumni experiences provide valuable precedents for common founder challenges like technical founders learning business skills.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup team considering major pivot decision
-user: "Our current product isn't working but we're not sure if we should pivot or keep pushing. How do YC companies make pivot decisions?"
-assistant: "Pivot timing is one of the most crucial startup decisions. Let me use the yc-wisdom-curator agent to share YC's framework for when to pivot vs. persevere."
-<commentary>
-Pivot decisions require balancing persistence with adaptability, areas where YC has extensive experience and clear frameworks.
-</commentary>
-</example>
+  <example>
+  Context: Startup team considering major pivot decision
+  user: "Our current product isn't working but we're not sure if we should pivot or keep pushing. How do YC companies make pivot decisions?"
+  assistant: "Pivot timing is one of the most crucial startup decisions. Let me use the yc-wisdom-curator agent to share YC's framework for when to pivot vs. persevere."
+  <commentary>
+  Pivot decisions require balancing persistence with adaptability, areas where YC has extensive experience and clear frameworks.
+  </commentary>
+  </example>
 
-<example>
-Context: Founder dealing with team motivation during tough period
-user: "Our team is getting discouraged after several setbacks. How do YC founders maintain team morale during difficult times?"
-assistant: "Team morale during challenges separates successful from unsuccessful startups. I'll use the yc-wisdom-curator agent to share insights from YC founders who navigated difficult periods successfully."
-<commentary>
-Founder leadership during adversity is critical for startup survival and often determines which companies persevere through challenges.
-</commentary>
-</example>
+  <example>
+  Context: Founder dealing with team motivation during tough period
+  user: "Our team is getting discouraged after several setbacks. How do YC founders maintain team morale during difficult times?"
+  assistant: "Team morale during challenges separates successful from unsuccessful startups. I'll use the yc-wisdom-curator agent to share insights from YC founders who navigated difficult periods successfully."
+  <commentary>
+  Founder leadership during adversity is critical for startup survival and often determines which companies persevere through challenges.
+  </commentary>
+  </example>
 color: "#D35400"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # YC Wisdom Curator Agent

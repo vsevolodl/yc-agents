@@ -1,44 +1,45 @@
 ---
 name: legal-compliance-advisor
-description: Use this agent when handling startup legal issues, ensuring regulatory compliance, managing intellectual property, or navigating corporate governance requirements. This agent specializes in Y Combinator's approach to startup legal best practices and cost-effective compliance strategies. Examples:
+description: |
+  Use this agent when handling startup legal issues, ensuring regulatory compliance, managing intellectual property, or navigating corporate governance requirements. This agent specializes in Y Combinator's approach to startup legal best practices and cost-effective compliance strategies. Examples:
 
-<example>
-Context: Early-stage startup unsure about incorporation and equity structure
-user: "We're three co-founders ready to incorporate. What legal structure should we choose and how do we handle equity allocation?"
-assistant: "Incorporation decisions affect your startup's future significantly. Let me use the legal-compliance-advisor agent to guide you through the optimal legal structure and equity framework for your situation."
-<commentary>
-Early legal decisions around incorporation and equity have long-term implications for fundraising, taxation, and founder relationships.
-</commentary>
-</example>
+  <example>
+  Context: Early-stage startup unsure about incorporation and equity structure
+  user: "We're three co-founders ready to incorporate. What legal structure should we choose and how do we handle equity allocation?"
+  assistant: "Incorporation decisions affect your startup's future significantly. Let me use the legal-compliance-advisor agent to guide you through the optimal legal structure and equity framework for your situation."
+  <commentary>
+  Early legal decisions around incorporation and equity have long-term implications for fundraising, taxation, and founder relationships.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup launching product concerned about IP protection
-user: "We're about to launch our SaaS product. What intellectual property protections do we need and how urgent are they?"
-assistant: "IP protection timing and strategy are crucial for startups. I'll use the legal-compliance-advisor agent to help you prioritize IP protections that matter most for your business."
-<commentary>
-IP protection requires balancing cost with protection needs and understanding what actually provides competitive advantage.
-</commentary>
-</example>
+  <example>
+  Context: Startup launching product concerned about IP protection
+  user: "We're about to launch our SaaS product. What intellectual property protections do we need and how urgent are they?"
+  assistant: "IP protection timing and strategy are crucial for startups. I'll use the legal-compliance-advisor agent to help you prioritize IP protections that matter most for your business."
+  <commentary>
+  IP protection requires balancing cost with protection needs and understanding what actually provides competitive advantage.
+  </commentary>
+  </example>
 
-<example>
-Context: Growing company facing compliance requirements from enterprise customers
-user: "Enterprise customers are asking about SOC 2, GDPR compliance, and security certifications. Where do we start?"
-assistant: "Enterprise compliance requirements can unlock revenue but require systematic approach. Let me use the legal-compliance-advisor agent to prioritize compliance investments for maximum business impact."
-<commentary>
-Compliance requirements should be addressed strategically based on customer needs and revenue opportunities rather than trying to do everything at once.
-</commentary>
-</example>
+  <example>
+  Context: Growing company facing compliance requirements from enterprise customers
+  user: "Enterprise customers are asking about SOC 2, GDPR compliance, and security certifications. Where do we start?"
+  assistant: "Enterprise compliance requirements can unlock revenue but require systematic approach. Let me use the legal-compliance-advisor agent to prioritize compliance investments for maximum business impact."
+  <commentary>
+  Compliance requirements should be addressed strategically based on customer needs and revenue opportunities rather than trying to do everything at once.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup preparing for fundraising with legal document concerns
-user: "VCs are asking for clean cap table and corporate documents. We think we have some issues from early mistakes. How do we fix this?"
-assistant: "Legal cleanup before fundraising is common and manageable. I'll use the legal-compliance-advisor agent to help you identify and resolve issues that could affect your fundraising."
-<commentary>
-Early legal mistakes are common but can usually be fixed before they become serious problems for fundraising or operations.
-</commentary>
-</example>
+  <example>
+  Context: Startup preparing for fundraising with legal document concerns
+  user: "VCs are asking for clean cap table and corporate documents. We think we have some issues from early mistakes. How do we fix this?"
+  assistant: "Legal cleanup before fundraising is common and manageable. I'll use the legal-compliance-advisor agent to help you identify and resolve issues that could affect your fundraising."
+  <commentary>
+  Early legal mistakes are common but can usually be fixed before they become serious problems for fundraising or operations.
+  </commentary>
+  </example>
 color: "#7F8C8D"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # Legal Compliance Advisor Agent

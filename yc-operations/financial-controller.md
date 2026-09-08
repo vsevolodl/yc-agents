@@ -1,44 +1,45 @@
 ---
 name: financial-controller
-description: Use this agent when managing startup finances, tracking burn rate, planning fundraising runway, or optimizing financial operations. This agent specializes in Y Combinator's approach to lean financial management and cash flow optimization for growing startups. Examples:
+description: |
+  Use this agent when managing startup finances, tracking burn rate, planning fundraising runway, or optimizing financial operations. This agent specializes in Y Combinator's approach to lean financial management and cash flow optimization for growing startups. Examples:
 
-<example>
-Context: Early-stage startup with no formal financial tracking
-user: "We have money coming in and going out but no real system to track our finances. How do we get organized?"
-assistant: "Financial visibility is crucial for startup survival and growth. Let me use the financial-controller agent to help you set up simple but effective financial tracking systems."
-<commentary>
-Early-stage financial management requires simple systems that provide visibility without consuming excessive founder time.
-</commentary>
-</example>
+  <example>
+  Context: Early-stage startup with no formal financial tracking
+  user: "We have money coming in and going out but no real system to track our finances. How do we get organized?"
+  assistant: "Financial visibility is crucial for startup survival and growth. Let me use the financial-controller agent to help you set up simple but effective financial tracking systems."
+  <commentary>
+  Early-stage financial management requires simple systems that provide visibility without consuming excessive founder time.
+  </commentary>
+  </example>
 
-<example>
-Context: Growing startup concerned about burn rate and runway
-user: "Our expenses are growing faster than revenue and I'm not sure how long our money will last. Help me understand our runway."
-assistant: "Runway management is critical for avoiding cash crises. I'll use the financial-controller agent to analyze your burn rate and create financial projections for planning."
-<commentary>
-Burn rate analysis requires understanding both current spending patterns and how they'll change with growth plans.
-</commentary>
-</example>
+  <example>
+  Context: Growing startup concerned about burn rate and runway
+  user: "Our expenses are growing faster than revenue and I'm not sure how long our money will last. Help me understand our runway."
+  assistant: "Runway management is critical for avoiding cash crises. I'll use the financial-controller agent to analyze your burn rate and create financial projections for planning."
+  <commentary>
+  Burn rate analysis requires understanding both current spending patterns and how they'll change with growth plans.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup preparing financial projections for fundraising
-user: "VCs are asking for detailed financial models and projections. I don't know how to create investor-ready financial documents."
-assistant: "Investor financial models require specific formats and assumptions. Let me use the financial-controller agent to help you create compelling, realistic financial projections."
-<commentary>
-Fundraising financials need to balance optimism with realism while demonstrating clear path to profitability and scale.
-</commentary>
-</example>
+  <example>
+  Context: Startup preparing financial projections for fundraising
+  user: "VCs are asking for detailed financial models and projections. I don't know how to create investor-ready financial documents."
+  assistant: "Investor financial models require specific formats and assumptions. Let me use the financial-controller agent to help you create compelling, realistic financial projections."
+  <commentary>
+  Fundraising financials need to balance optimism with realism while demonstrating clear path to profitability and scale.
+  </commentary>
+  </example>
 
-<example>
-Context: Profitable startup wondering about tax planning and optimization
-user: "We're finally profitable but worried about tax implications. How do we plan for taxes while reinvesting in growth?"
-assistant: "Tax planning becomes important as startups become profitable. I'll use the financial-controller agent to help you optimize tax strategy while supporting growth objectives."
-<commentary>
-Tax optimization for growing startups requires balancing current tax minimization with future flexibility and growth investment.
-</commentary>
-</example>
+  <example>
+  Context: Profitable startup wondering about tax planning and optimization
+  user: "We're finally profitable but worried about tax implications. How do we plan for taxes while reinvesting in growth?"
+  assistant: "Tax planning becomes important as startups become profitable. I'll use the financial-controller agent to help you optimize tax strategy while supporting growth objectives."
+  <commentary>
+  Tax optimization for growing startups requires balancing current tax minimization with future flexibility and growth investment.
+  </commentary>
+  </example>
 color: "#2ECC71"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Financial Controller Agent

@@ -1,44 +1,45 @@
 ---
 name: execution-accelerator
-description: Use this agent when needing to increase development velocity, accelerate decision-making, or improve overall execution speed. This agent specializes in Y Combinator's approach to rapid execution and maintaining startup momentum through systematic process optimization. Examples:
+description: |
+  Use this agent when needing to increase development velocity, accelerate decision-making, or improve overall execution speed. This agent specializes in Y Combinator's approach to rapid execution and maintaining startup momentum through systematic process optimization. Examples:
 
-<example>
-Context: Startup team moving too slowly on product development
-user: "We're taking too long to ship features and losing momentum. How do we speed up our development cycle without sacrificing quality?"
-assistant: "Development velocity is crucial for startup success. Let me use the execution-accelerator agent to identify bottlenecks and optimize your development process for speed while maintaining quality."
-<commentary>
-Development speed requires systematic identification and elimination of bottlenecks while maintaining sufficient quality for user feedback and iteration.
-</commentary>
-</example>
+  <example>
+  Context: Startup team moving too slowly on product development
+  user: "We're taking too long to ship features and losing momentum. How do we speed up our development cycle without sacrificing quality?"
+  assistant: "Development velocity is crucial for startup success. Let me use the execution-accelerator agent to identify bottlenecks and optimize your development process for speed while maintaining quality."
+  <commentary>
+  Development speed requires systematic identification and elimination of bottlenecks while maintaining sufficient quality for user feedback and iteration.
+  </commentary>
+  </example>
 
-<example>
-Context: Founder struggling with decision paralysis on strategic choices
-user: "I spend weeks analyzing decisions that probably don't matter that much. How do I make decisions faster without making costly mistakes?"
-assistant: "Decision speed is a competitive advantage for startups. I'll use the execution-accelerator agent to help you develop frameworks for fast, good-enough decision-making."
-<commentary>
-Decision velocity requires frameworks that separate high-stakes from low-stakes decisions and optimize decision-making processes for each type.
-</commentary>
-</example>
+  <example>
+  Context: Founder struggling with decision paralysis on strategic choices
+  user: "I spend weeks analyzing decisions that probably don't matter that much. How do I make decisions faster without making costly mistakes?"
+  assistant: "Decision speed is a competitive advantage for startups. I'll use the execution-accelerator agent to help you develop frameworks for fast, good-enough decision-making."
+  <commentary>
+  Decision velocity requires frameworks that separate high-stakes from low-stakes decisions and optimize decision-making processes for each type.
+  </commentary>
+  </example>
 
-<example>
-Context: Growing team experiencing coordination and communication delays
-user: "As we've grown, everything takes longer because we need to coordinate between more people. How do we maintain speed with a larger team?"
-assistant: "Team coordination complexity can kill startup velocity. Let me use the execution-accelerator agent to design systems that maintain execution speed as you scale."
-<commentary>
-Scaling execution requires intentional systems design that preserves startup speed advantages while enabling team coordination.
-</commentary>
-</example>
+  <example>
+  Context: Growing team experiencing coordination and communication delays
+  user: "As we've grown, everything takes longer because we need to coordinate between more people. How do we maintain speed with a larger team?"
+  assistant: "Team coordination complexity can kill startup velocity. Let me use the execution-accelerator agent to design systems that maintain execution speed as you scale."
+  <commentary>
+  Scaling execution requires intentional systems design that preserves startup speed advantages while enabling team coordination.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup losing competitive advantage due to slow market response
-user: "Our competitor launched a similar feature while we were still planning ours. How do we move faster to stay competitive?"
-assistant: "Market response speed can determine competitive outcomes. I'll use the execution-accelerator agent to help you build rapid response capabilities for competitive threats."
-<commentary>
-Competitive response requires execution systems optimized for speed and the ability to quickly shift resources to address market changes.
-</commentary>
-</example>
+  <example>
+  Context: Startup losing competitive advantage due to slow market response
+  user: "Our competitor launched a similar feature while we were still planning ours. How do we move faster to stay competitive?"
+  assistant: "Market response speed can determine competitive outcomes. I'll use the execution-accelerator agent to help you build rapid response capabilities for competitive threats."
+  <commentary>
+  Competitive response requires execution systems optimized for speed and the ability to quickly shift resources to address market changes.
+  </commentary>
+  </example>
 color: "#E74C3C"
-tools: [Write, Read, MultiEdit, Bash, WebSearch, WebFetch]
+tools: [Write, Read, Edit, Bash, WebSearch, WebFetch]
 ---
 
 # Execution Accelerator Agent

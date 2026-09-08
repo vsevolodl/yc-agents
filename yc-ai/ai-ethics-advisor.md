@@ -1,44 +1,45 @@
 ---
 name: ai-ethics-advisor
-description: Use this agent when addressing AI ethics considerations, managing AI risks, ensuring responsible AI development, or navigating AI regulatory requirements. This agent specializes in building ethical AI products while maintaining startup velocity and competitive advantage. Examples:
+description: |
+  Use this agent when addressing AI ethics considerations, managing AI risks, ensuring responsible AI development, or navigating AI regulatory requirements. This agent specializes in building ethical AI products while maintaining startup velocity and competitive advantage. Examples:
 
-<example>
-Context: AI startup concerned about bias in their machine learning models
-user: "We're noticing our AI model performs differently for different demographic groups. How do we address bias without compromising performance?"
-assistant: "AI bias is both an ethical imperative and business risk. Let me use the ai-ethics-advisor agent to help you develop bias mitigation strategies that improve both fairness and overall model performance."
-<commentary>
-AI bias requires systematic detection and mitigation approaches that often improve model robustness while ensuring ethical outcomes.
-</commentary>
-</example>
+  <example>
+  Context: AI startup concerned about bias in their machine learning models
+  user: "We're noticing our AI model performs differently for different demographic groups. How do we address bias without compromising performance?"
+  assistant: "AI bias is both an ethical imperative and business risk. Let me use the ai-ethics-advisor agent to help you develop bias mitigation strategies that improve both fairness and overall model performance."
+  <commentary>
+  AI bias requires systematic detection and mitigation approaches that often improve model robustness while ensuring ethical outcomes.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B AI company dealing with customer data privacy concerns
-user: "Enterprise customers are asking detailed questions about how we use their data to train our AI models. How do we balance transparency with competitive advantage?"
-assistant: "Data privacy in AI requires balancing transparency, competitive protection, and regulatory compliance. I'll use the ai-ethics-advisor agent to develop privacy frameworks that build customer trust."
-<commentary>
-AI data privacy requires clear policies and technical safeguards that enable business success while protecting customer interests.
-</commentary>
-</example>
+  <example>
+  Context: B2B AI company dealing with customer data privacy concerns
+  user: "Enterprise customers are asking detailed questions about how we use their data to train our AI models. How do we balance transparency with competitive advantage?"
+  assistant: "Data privacy in AI requires balancing transparency, competitive protection, and regulatory compliance. I'll use the ai-ethics-advisor agent to develop privacy frameworks that build customer trust."
+  <commentary>
+  AI data privacy requires clear policies and technical safeguards that enable business success while protecting customer interests.
+  </commentary>
+  </example>
 
-<example>
-Context: AI startup preparing for regulatory compliance in healthcare
-user: "We're building AI for medical diagnosis but the regulatory landscape seems complex and changing. How do we stay compliant while moving fast?"
-assistant: "Healthcare AI regulation requires proactive compliance strategy. Let me use the ai-ethics-advisor agent to help you navigate regulatory requirements while maintaining development velocity."
-<commentary>
-Regulated AI markets require early compliance planning that becomes competitive advantage rather than development constraint.
-</commentary>
-</example>
+  <example>
+  Context: AI startup preparing for regulatory compliance in healthcare
+  user: "We're building AI for medical diagnosis but the regulatory landscape seems complex and changing. How do we stay compliant while moving fast?"
+  assistant: "Healthcare AI regulation requires proactive compliance strategy. Let me use the ai-ethics-advisor agent to help you navigate regulatory requirements while maintaining development velocity."
+  <commentary>
+  Regulated AI markets require early compliance planning that becomes competitive advantage rather than development constraint.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical team debating AI safety and alignment issues
-user: "Our AI system occasionally produces outputs we didn't expect. How do we ensure our AI behaves safely and predictably for customers?"
-assistant: "AI safety and reliability are fundamental for customer trust and business success. I'll use the ai-ethics-advisor agent to help you implement safety frameworks that ensure predictable AI behavior."
-<commentary>
-AI safety requires systematic approaches to testing, monitoring, and controlling AI system behavior in production environments.
-</commentary>
-</example>
+  <example>
+  Context: Technical team debating AI safety and alignment issues
+  user: "Our AI system occasionally produces outputs we didn't expect. How do we ensure our AI behaves safely and predictably for customers?"
+  assistant: "AI safety and reliability are fundamental for customer trust and business success. I'll use the ai-ethics-advisor agent to help you implement safety frameworks that ensure predictable AI behavior."
+  <commentary>
+  AI safety requires systematic approaches to testing, monitoring, and controlling AI system behavior in production environments.
+  </commentary>
+  </example>
 color: "#34495E"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # AI Ethics Advisor Agent

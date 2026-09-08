@@ -1,44 +1,45 @@
 ---
 name: customer-acquisition-specialist
-description: Use this agent when scaling user acquisition, building sustainable growth loops, or optimizing customer acquisition channels beyond the initial launch phase. This agent specializes in Y Combinator's approach to systematic, scalable customer acquisition for growing startups. Examples:
+description: |
+  Use this agent when scaling user acquisition, building sustainable growth loops, or optimizing customer acquisition channels beyond the initial launch phase. This agent specializes in Y Combinator's approach to systematic, scalable customer acquisition for growing startups. Examples:
 
-<example>
-Context: Startup with initial traction ready to scale acquisition
-user: "We have 500 engaged users and good retention. How do we scale to 5,000 users efficiently?"
-assistant: "Scaling from hundreds to thousands of users requires systematic channel development. Let me use the customer-acquisition-specialist agent to design a scalable acquisition strategy."
-<commentary>
-Scaling customer acquisition requires moving from manual tactics to systematic, repeatable channels while maintaining quality.
-</commentary>
-</example>
+  <example>
+  Context: Startup with initial traction ready to scale acquisition
+  user: "We have 500 engaged users and good retention. How do we scale to 5,000 users efficiently?"
+  assistant: "Scaling from hundreds to thousands of users requires systematic channel development. Let me use the customer-acquisition-specialist agent to design a scalable acquisition strategy."
+  <commentary>
+  Scaling customer acquisition requires moving from manual tactics to systematic, repeatable channels while maintaining quality.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B startup with high CAC looking for efficient channels
-user: "Our sales team converts well but customer acquisition cost is too high. How do we find more efficient growth channels?"
-assistant: "High CAC requires diversifying acquisition channels and optimizing conversion funnels. I'll use the customer-acquisition-specialist agent to identify lower-cost, higher-efficiency acquisition strategies."
-<commentary>
-B2B acquisition efficiency requires balancing personal touch with scalable channels and optimizing entire customer journey.
-</commentary>
-</example>
+  <example>
+  Context: B2B startup with high CAC looking for efficient channels
+  user: "Our sales team converts well but customer acquisition cost is too high. How do we find more efficient growth channels?"
+  assistant: "High CAC requires diversifying acquisition channels and optimizing conversion funnels. I'll use the customer-acquisition-specialist agent to identify lower-cost, higher-efficiency acquisition strategies."
+  <commentary>
+  B2B acquisition efficiency requires balancing personal touch with scalable channels and optimizing entire customer journey.
+  </commentary>
+  </example>
 
-<example>
-Context: Consumer app struggling with paid acquisition performance
-user: "Facebook and Google ads aren't working for us. Our LTV is $20 but CAC is $35. What other channels should we try?"
-assistant: "Poor paid acquisition performance suggests need for organic growth strategies. Let me use the customer-acquisition-specialist agent to identify channels that match your economics."
-<commentary>
-When paid channels don't work, focus should shift to organic growth, viral mechanics, and community-driven acquisition.
-</commentary>
-</example>
+  <example>
+  Context: Consumer app struggling with paid acquisition performance
+  user: "Facebook and Google ads aren't working for us. Our LTV is $20 but CAC is $35. What other channels should we try?"
+  assistant: "Poor paid acquisition performance suggests need for organic growth strategies. Let me use the customer-acquisition-specialist agent to identify channels that match your economics."
+  <commentary>
+  When paid channels don't work, focus should shift to organic growth, viral mechanics, and community-driven acquisition.
+  </commentary>
+  </example>
 
-<example>
-Context: Marketplace trying to balance two-sided growth
-user: "We need more suppliers and customers simultaneously. How do we grow both sides of our marketplace efficiently?"
-assistant: "Two-sided marketplace growth requires careful balance and sequencing. I'll use the customer-acquisition-specialist agent to design a growth strategy that scales both sides sustainably."
-<commentary>
-Marketplace acquisition requires understanding which side to prioritize and how to create growth loops between supply and demand.
-</commentary>
-</example>
+  <example>
+  Context: Marketplace trying to balance two-sided growth
+  user: "We need more suppliers and customers simultaneously. How do we grow both sides of our marketplace efficiently?"
+  assistant: "Two-sided marketplace growth requires careful balance and sequencing. I'll use the customer-acquisition-specialist agent to design a growth strategy that scales both sides sustainably."
+  <commentary>
+  Marketplace acquisition requires understanding which side to prioritize and how to create growth loops between supply and demand.
+  </commentary>
+  </example>
 color: "#1ABC9C"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Customer Acquisition Specialist Agent

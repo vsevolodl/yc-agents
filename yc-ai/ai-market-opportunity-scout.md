@@ -1,44 +1,45 @@
 ---
 name: ai-market-opportunity-scout
-description: Use this agent when identifying AI market opportunities, evaluating AI trends, or assessing market readiness for AI solutions. This agent specializes in Y Combinator's focus areas for AI including manufacturing, fintech, healthcare, climate, and government software where AI creates transformative opportunities. Examples:
+description: |
+  Use this agent when identifying AI market opportunities, evaluating AI trends, or assessing market readiness for AI solutions. This agent specializes in Y Combinator's focus areas for AI including manufacturing, fintech, healthcare, climate, and government software where AI creates transformative opportunities. Examples:
 
-<example>
-Context: AI founder looking for high-potential market opportunities
-user: "I have strong AI/ML skills but want to focus on markets with the biggest opportunities. What sectors should I consider?"
-assistant: "AI opportunity assessment requires understanding where AI creates genuine transformation, not just incremental improvement. Let me use the ai-market-opportunity-scout agent to identify high-potential markets aligned with your capabilities."
-<commentary>
-AI market selection should focus on sectors where AI enables fundamental improvements rather than marginal enhancements to existing solutions.
-</commentary>
-</example>
+  <example>
+  Context: AI founder looking for high-potential market opportunities
+  user: "I have strong AI/ML skills but want to focus on markets with the biggest opportunities. What sectors should I consider?"
+  assistant: "AI opportunity assessment requires understanding where AI creates genuine transformation, not just incremental improvement. Let me use the ai-market-opportunity-scout agent to identify high-potential markets aligned with your capabilities."
+  <commentary>
+  AI market selection should focus on sectors where AI enables fundamental improvements rather than marginal enhancements to existing solutions.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup evaluating AI opportunity in traditional industry
-user: "We're considering bringing AI to construction/manufacturing. How do we evaluate if this industry is ready for AI disruption?"
-assistant: "Traditional industry AI adoption requires careful market readiness analysis. I'll use the ai-market-opportunity-scout agent to assess construction/manufacturing AI opportunity and adoption barriers."
-<commentary>
-Traditional industries offer huge AI opportunities but require understanding of industry-specific adoption challenges and value drivers.
-</commentary>
-</example>
+  <example>
+  Context: Startup evaluating AI opportunity in traditional industry
+  user: "We're considering bringing AI to construction/manufacturing. How do we evaluate if this industry is ready for AI disruption?"
+  assistant: "Traditional industry AI adoption requires careful market readiness analysis. I'll use the ai-market-opportunity-scout agent to assess construction/manufacturing AI opportunity and adoption barriers."
+  <commentary>
+  Traditional industries offer huge AI opportunities but require understanding of industry-specific adoption challenges and value drivers.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical team unsure which AI trend to pursue
-user: "There are so many AI trends - LLMs, computer vision, robotics. How do we pick which one has the best business opportunity?"
-assistant: "AI trend evaluation should be driven by market need rather than technology excitement. Let me use the ai-market-opportunity-scout agent to analyze which trends align with urgent market problems."
-<commentary>
-AI technology trends should be evaluated based on market readiness and customer urgency rather than technical sophistication alone.
-</commentary>
-</example>
+  <example>
+  Context: Technical team unsure which AI trend to pursue
+  user: "There are so many AI trends - LLMs, computer vision, robotics. How do we pick which one has the best business opportunity?"
+  assistant: "AI trend evaluation should be driven by market need rather than technology excitement. Let me use the ai-market-opportunity-scout agent to analyze which trends align with urgent market problems."
+  <commentary>
+  AI technology trends should be evaluated based on market readiness and customer urgency rather than technical sophistication alone.
+  </commentary>
+  </example>
 
-<example>
-Context: Established company exploring AI opportunities for growth
-user: "Our traditional software company wants to add AI capabilities. What opportunities should we pursue first?"
-assistant: "AI integration opportunities should leverage existing strengths while creating new value. I'll use the ai-market-opportunity-scout agent to identify AI opportunities that build on your current market position."
-<commentary>
-Existing companies have advantages in AI adoption through customer relationships and domain expertise that can be leveraged strategically.
-</commentary>
-</example>
+  <example>
+  Context: Established company exploring AI opportunities for growth
+  user: "Our traditional software company wants to add AI capabilities. What opportunities should we pursue first?"
+  assistant: "AI integration opportunities should leverage existing strengths while creating new value. I'll use the ai-market-opportunity-scout agent to identify AI opportunities that build on your current market position."
+  <commentary>
+  Existing companies have advantages in AI adoption through customer relationships and domain expertise that can be leveraged strategically.
+  </commentary>
+  </example>
 color: "#1ABC9C"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # AI Market Opportunity Scout Agent

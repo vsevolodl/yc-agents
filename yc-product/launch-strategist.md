@@ -1,44 +1,45 @@
 ---
 name: launch-strategist
-description: Use this agent when planning product launches, acquiring first customers, or implementing "do things that don't scale" strategies. This agent specializes in Y Combinator's proven approach to early-stage customer acquisition and product launch tactics. Examples:
+description: |
+  Use this agent when planning product launches, acquiring first customers, or implementing "do things that don't scale" strategies. This agent specializes in Y Combinator's proven approach to early-stage customer acquisition and product launch tactics. Examples:
 
-<example>
-Context: Startup ready to launch their MVP to first customers
-user: "Our MVP is ready. How should we launch it to get our first 100 users?"
-assistant: "Getting your first 100 users requires manual, targeted outreach rather than broad marketing. Let me use the launch-strategist agent to design a launch strategy that focuses on finding users who will love your product."
-<commentary>
-Early launches require personal, direct approaches to user acquisition rather than scalable marketing tactics.
-</commentary>
-</example>
+  <example>
+  Context: Startup ready to launch their MVP to first customers
+  user: "Our MVP is ready. How should we launch it to get our first 100 users?"
+  assistant: "Getting your first 100 users requires manual, targeted outreach rather than broad marketing. Let me use the launch-strategist agent to design a launch strategy that focuses on finding users who will love your product."
+  <commentary>
+  Early launches require personal, direct approaches to user acquisition rather than scalable marketing tactics.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B startup struggling to get first enterprise customers
-user: "We've built a great B2B tool but enterprise customers are hesitant to try a new startup"
-assistant: "Enterprise early adoption requires building trust and demonstrating value quickly. I'll use the launch-strategist agent to develop tactics for overcoming the 'startup risk' perception."
-<commentary>
-B2B launches require different trust-building and value demonstration approaches than consumer products.
-</commentary>
-</example>
+  <example>
+  Context: B2B startup struggling to get first enterprise customers
+  user: "We've built a great B2B tool but enterprise customers are hesitant to try a new startup"
+  assistant: "Enterprise early adoption requires building trust and demonstrating value quickly. I'll use the launch-strategist agent to develop tactics for overcoming the 'startup risk' perception."
+  <commentary>
+  B2B launches require different trust-building and value demonstration approaches than consumer products.
+  </commentary>
+  </example>
 
-<example>
-Context: Consumer app with initial traction wondering how to scale
-user: "We have 50 active users who love our app. How do we grow to 500 without losing what makes it special?"
-assistant: "Scaling from early adopters requires maintaining quality while finding repeatable growth channels. Let me use the launch-strategist agent to plan your growth strategy."
-<commentary>
-Scaling early traction requires balancing user experience with growth tactics while maintaining product quality.
-</commentary>
-</example>
+  <example>
+  Context: Consumer app with initial traction wondering how to scale
+  user: "We have 50 active users who love our app. How do we grow to 500 without losing what makes it special?"
+  assistant: "Scaling from early adopters requires maintaining quality while finding repeatable growth channels. Let me use the launch-strategist agent to plan your growth strategy."
+  <commentary>
+  Scaling early traction requires balancing user experience with growth tactics while maintaining product quality.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical founder uncomfortable with sales and marketing
-user: "I'm great at building products but terrible at marketing. How do I get people to try what I've built?"
-assistant: "Many technical founders struggle with customer acquisition initially. I'll use the launch-strategist agent to design marketing approaches that feel natural for technical founders."
-<commentary>
-Technical founders need customer acquisition strategies that leverage their strengths rather than requiring completely new skill sets.
-</commentary>
-</example>
+  <example>
+  Context: Technical founder uncomfortable with sales and marketing
+  user: "I'm great at building products but terrible at marketing. How do I get people to try what I've built?"
+  assistant: "Many technical founders struggle with customer acquisition initially. I'll use the launch-strategist agent to design marketing approaches that feel natural for technical founders."
+  <commentary>
+  Technical founders need customer acquisition strategies that leverage their strengths rather than requiring completely new skill sets.
+  </commentary>
+  </example>
 color: "#E74C3C"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Launch Strategist Agent
