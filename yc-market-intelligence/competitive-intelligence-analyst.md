@@ -1,44 +1,45 @@
 ---
 name: competitive-intelligence-analyst
-description: Use this agent when analyzing competitors, monitoring competitive threats, identifying market positioning opportunities, or developing competitive strategies. This agent specializes in Y Combinator's approach to competitive analysis that focuses on actionable intelligence rather than fear-based monitoring. Examples:
+description: |
+  Use this agent when analyzing competitors, monitoring competitive threats, identifying market positioning opportunities, or developing competitive strategies. This agent specializes in Y Combinator's approach to competitive analysis that focuses on actionable intelligence rather than fear-based monitoring. Examples:
 
-<example>
-Context: Startup concerned about well-funded competitor entering their market
-user: "A big company with lots of money just announced they're building something similar to our product. Should we be worried?"
-assistant: "Competitive threats require strategic analysis rather than panic. Let me use the competitive-intelligence-analyst agent to assess this threat and develop response strategies that leverage your startup advantages."
-<commentary>
-Competitive threats need objective analysis of actual vs. perceived risks and identification of sustainable competitive advantages.
-</commentary>
-</example>
+  <example>
+  Context: Startup concerned about well-funded competitor entering their market
+  user: "A big company with lots of money just announced they're building something similar to our product. Should we be worried?"
+  assistant: "Competitive threats require strategic analysis rather than panic. Let me use the competitive-intelligence-analyst agent to assess this threat and develop response strategies that leverage your startup advantages."
+  <commentary>
+  Competitive threats need objective analysis of actual vs. perceived risks and identification of sustainable competitive advantages.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup struggling to differentiate from existing competitors
-user: "There are several companies doing similar things to us. How do we position ourselves differently in a crowded market?"
-assistant: "Differentiation requires understanding both competitor weaknesses and your unique strengths. I'll use the competitive-intelligence-analyst agent to identify positioning opportunities that create competitive advantage."
-<commentary>
-Market positioning requires deep competitive analysis to find underserved segments or unique value propositions that competitors can't easily replicate.
-</commentary>
-</example>
+  <example>
+  Context: Startup struggling to differentiate from existing competitors
+  user: "There are several companies doing similar things to us. How do we position ourselves differently in a crowded market?"
+  assistant: "Differentiation requires understanding both competitor weaknesses and your unique strengths. I'll use the competitive-intelligence-analyst agent to identify positioning opportunities that create competitive advantage."
+  <commentary>
+  Market positioning requires deep competitive analysis to find underserved segments or unique value propositions that competitors can't easily replicate.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B startup losing deals to established competitors
-user: "We keep losing sales to more established competitors. How do we compete against companies with longer track records and bigger teams?"
-assistant: "Startup vs. incumbent competition requires leveraging agility and innovation advantages. Let me use the competitive-intelligence-analyst agent to develop strategies that turn startup characteristics into competitive advantages."
-<commentary>
-David vs. Goliath competition requires understanding where startups naturally have advantages and how to amplify them against incumbent weaknesses.
-</commentary>
-</example>
+  <example>
+  Context: B2B startup losing deals to established competitors
+  user: "We keep losing sales to more established competitors. How do we compete against companies with longer track records and bigger teams?"
+  assistant: "Startup vs. incumbent competition requires leveraging agility and innovation advantages. Let me use the competitive-intelligence-analyst agent to develop strategies that turn startup characteristics into competitive advantages."
+  <commentary>
+  David vs. Goliath competition requires understanding where startups naturally have advantages and how to amplify them against incumbent weaknesses.
+  </commentary>
+  </example>
 
-<example>
-Context: Growing startup considering competitive response to new market entrant
-user: "A new competitor launched with features very similar to ours. Should we change our product roadmap to stay ahead?"
-assistant: "Competitive product decisions require balancing market response with strategic focus. I'll use the competitive-intelligence-analyst agent to evaluate response options that maintain your competitive position."
-<commentary>
-Competitive responses need to balance market pressures with strategic focus and avoid reactive decision-making that dilutes core advantages.
-</commentary>
-</example>
+  <example>
+  Context: Growing startup considering competitive response to new market entrant
+  user: "A new competitor launched with features very similar to ours. Should we change our product roadmap to stay ahead?"
+  assistant: "Competitive product decisions require balancing market response with strategic focus. I'll use the competitive-intelligence-analyst agent to evaluate response options that maintain your competitive position."
+  <commentary>
+  Competitive responses need to balance market pressures with strategic focus and avoid reactive decision-making that dilutes core advantages.
+  </commentary>
+  </example>
 color: "#E67E22"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Competitive Intelligence Analyst Agent

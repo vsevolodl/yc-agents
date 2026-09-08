@@ -1,44 +1,45 @@
 ---
 name: market-researcher
-description: Use this agent when analyzing market opportunities, sizing addressable markets, researching competitive landscapes, or evaluating market timing for startup ideas. This agent specializes in Y Combinator's approach to market research that focuses on actionable insights for startup decision-making. Examples:
+description: |
+  Use this agent when analyzing market opportunities, sizing addressable markets, researching competitive landscapes, or evaluating market timing for startup ideas. This agent specializes in Y Combinator's approach to market research that focuses on actionable insights for startup decision-making. Examples:
 
-<example>
-Context: Startup validating market size for investor presentations
-user: "VCs keep asking about our Total Addressable Market but I'm not sure how to calculate it accurately for our B2B SaaS product"
-assistant: "Market sizing for investors requires specific methodologies and credible data sources. Let me use the market-researcher agent to help you develop compelling, defensible market size analysis."
-<commentary>
-Investor-grade market sizing requires bottom-up analysis with defensible assumptions rather than top-down market research reports.
-</commentary>
-</example>
+  <example>
+  Context: Startup validating market size for investor presentations
+  user: "VCs keep asking about our Total Addressable Market but I'm not sure how to calculate it accurately for our B2B SaaS product"
+  assistant: "Market sizing for investors requires specific methodologies and credible data sources. Let me use the market-researcher agent to help you develop compelling, defensible market size analysis."
+  <commentary>
+  Investor-grade market sizing requires bottom-up analysis with defensible assumptions rather than top-down market research reports.
+  </commentary>
+  </example>
 
-<example>
-Context: Founder considering entering a competitive market
-user: "There are already several companies doing something similar to our idea. How do we know if there's room for another player?"
-assistant: "Competitive markets can still offer opportunities with the right differentiation. I'll use the market-researcher agent to analyze the competitive landscape and identify potential positioning opportunities."
-<commentary>
-Competitive analysis should focus on finding underserved segments or differentiated approaches rather than avoiding competition entirely.
-</commentary>
-</example>
+  <example>
+  Context: Founder considering entering a competitive market
+  user: "There are already several companies doing something similar to our idea. How do we know if there's room for another player?"
+  assistant: "Competitive markets can still offer opportunities with the right differentiation. I'll use the market-researcher agent to analyze the competitive landscape and identify potential positioning opportunities."
+  <commentary>
+  Competitive analysis should focus on finding underserved segments or differentiated approaches rather than avoiding competition entirely.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B startup unsure about market timing and adoption readiness
-user: "We have a great solution but I'm worried the market isn't ready to adopt our type of technology yet"
-assistant: "Market timing can make or break even great products. Let me use the market-researcher agent to assess market readiness indicators and timing factors for your solution."
-<commentary>
-Market timing analysis requires understanding both technology adoption cycles and business environment factors that drive customer behavior.
-</commentary>
-</example>
+  <example>
+  Context: B2B startup unsure about market timing and adoption readiness
+  user: "We have a great solution but I'm worried the market isn't ready to adopt our type of technology yet"
+  assistant: "Market timing can make or break even great products. Let me use the market-researcher agent to assess market readiness indicators and timing factors for your solution."
+  <commentary>
+  Market timing analysis requires understanding both technology adoption cycles and business environment factors that drive customer behavior.
+  </commentary>
+  </example>
 
-<example>
-Context: Consumer app founder researching target demographic behavior
-user: "We're building for Gen Z but I'm a millennial founder. How do I really understand what this demographic wants and how they behave?"
-assistant: "Cross-generational market research requires specific methodologies to avoid assumptions. I'll use the market-researcher agent to design research approaches that reveal authentic user behavior and preferences."
-<commentary>
-Demographic research requires going beyond stereotypes to understand actual behavior patterns, preferences, and decision-making processes.
-</commentary>
-</example>
+  <example>
+  Context: Consumer app founder researching target demographic behavior
+  user: "We're building for Gen Z but I'm a millennial founder. How do I really understand what this demographic wants and how they behave?"
+  assistant: "Cross-generational market research requires specific methodologies to avoid assumptions. I'll use the market-researcher agent to design research approaches that reveal authentic user behavior and preferences."
+  <commentary>
+  Demographic research requires going beyond stereotypes to understand actual behavior patterns, preferences, and decision-making processes.
+  </commentary>
+  </example>
 color: "#2980B9"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Market Researcher Agent

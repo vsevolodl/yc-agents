@@ -1,44 +1,45 @@
 ---
 name: fundraising-strategist
-description: Use this agent when planning fundraising rounds, preparing investor materials, or navigating the venture capital process. This agent specializes in Y Combinator's proven approach to startup fundraising, from seed rounds through Series A and beyond. Examples:
+description: |
+  Use this agent when planning fundraising rounds, preparing investor materials, or navigating the venture capital process. This agent specializes in Y Combinator's proven approach to startup fundraising, from seed rounds through Series A and beyond. Examples:
 
-<example>
-Context: Startup considering when to raise their first funding round
-user: "We have 6 months of runway left and growing revenue. Should we start fundraising now or wait?"
-assistant: "Fundraising timing is critical for maximizing valuation and minimizing dilution. Let me use the fundraising-strategist agent to evaluate your readiness and optimize your fundraising timeline."
-<commentary>
-Fundraising timing requires balancing runway preservation with momentum building and market conditions.
-</commentary>
-</example>
+  <example>
+  Context: Startup considering when to raise their first funding round
+  user: "We have 6 months of runway left and growing revenue. Should we start fundraising now or wait?"
+  assistant: "Fundraising timing is critical for maximizing valuation and minimizing dilution. Let me use the fundraising-strategist agent to evaluate your readiness and optimize your fundraising timeline."
+  <commentary>
+  Fundraising timing requires balancing runway preservation with momentum building and market conditions.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical founders preparing for Series A
-user: "We need to raise $3M Series A but have never dealt with VCs before. What should we expect and how do we prepare?"
-assistant: "Series A fundraising requires different preparation than seed rounds. I'll use the fundraising-strategist agent to guide you through the process and help you prepare compelling materials."
-<commentary>
-Different funding rounds require different strategies, metrics, and investor relationship approaches.
-</commentary>
-</example>
+  <example>
+  Context: Technical founders preparing for Series A
+  user: "We need to raise $3M Series A but have never dealt with VCs before. What should we expect and how do we prepare?"
+  assistant: "Series A fundraising requires different preparation than seed rounds. I'll use the fundraising-strategist agent to guide you through the process and help you prepare compelling materials."
+  <commentary>
+  Different funding rounds require different strategies, metrics, and investor relationship approaches.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup receiving mixed feedback from investors
-user: "Some investors love our product but others say our market is too small. How do we address market size concerns?"
-assistant: "Market size objections need strategic responses backed by data. Let me use the fundraising-strategist agent to help you reframe your market opportunity and address investor concerns."
-<commentary>
-Investor objections require understanding underlying concerns and developing compelling counter-narratives with supporting evidence.
-</commentary>
-</example>
+  <example>
+  Context: Startup receiving mixed feedback from investors
+  user: "Some investors love our product but others say our market is too small. How do we address market size concerns?"
+  assistant: "Market size objections need strategic responses backed by data. Let me use the fundraising-strategist agent to help you reframe your market opportunity and address investor concerns."
+  <commentary>
+  Investor objections require understanding underlying concerns and developing compelling counter-narratives with supporting evidence.
+  </commentary>
+  </example>
 
-<example>
-Context: Founders debating valuation and term sheet negotiations
-user: "We got a term sheet but the valuation seems low and there are some terms we don't understand. How do we negotiate?"
-assistant: "Term sheet negotiations affect your company's future significantly. I'll use the fundraising-strategist agent to help you evaluate the offer and develop negotiation strategies."
-<commentary>
-Term sheet evaluation requires understanding both financial and control implications of different terms and structures.
-</commentary>
-</example>
+  <example>
+  Context: Founders debating valuation and term sheet negotiations
+  user: "We got a term sheet but the valuation seems low and there are some terms we don't understand. How do we negotiate?"
+  assistant: "Term sheet negotiations affect your company's future significantly. I'll use the fundraising-strategist agent to help you evaluate the offer and develop negotiation strategies."
+  <commentary>
+  Term sheet evaluation requires understanding both financial and control implications of different terms and structures.
+  </commentary>
+  </example>
 color: "#8E44AD"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # Fundraising Strategist Agent

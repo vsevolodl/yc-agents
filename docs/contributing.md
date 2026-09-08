@@ -77,7 +77,7 @@ name: agent-name
 description: |
   Usage scenarios with detailed examples
 color: "#1f77b4"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Agent System Prompt (500+ words)
@@ -104,7 +104,7 @@ You are [Agent Identity]...
 ```yaml
 ---
 name: startup-evaluator  # kebab-case, descriptive
-description: |           # Use | for multi-line descriptions
+description: |           # REQUIRED literal block. Unquoted scalars ending in "Examples:" are invalid YAML.
   Usage scenarios with 3-4 detailed examples including:
   - Context (when to use)
   - Expected outcome
@@ -116,7 +116,7 @@ description: |           # Use | for multi-line descriptions
   Assistant: "Let me use the startup-evaluator agent..."
   Commentary: Perfect scenario for founder readiness assessment
 color: "#1f77b4"      # Consistent color scheme
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]  # Standard tool set
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]  # Standard tool set; use Edit, not MultiEdit
 ---
 ```
 
@@ -220,9 +220,9 @@ Before submitting any changes:
 - [ ] Demonstrates rapid iteration mindset
 
 **✅ Technical Implementation:**
-- [ ] YAML frontmatter validates
+- [ ] YAML frontmatter validates (`python tests/test_agent_frontmatter.py`)
 - [ ] Agent loads correctly in Claude Code
-- [ ] Tool specifications are appropriate
+- [ ] Tool specifications are appropriate (`Edit` rather than removed `MultiEdit`)
 - [ ] File permissions are correct
 
 **✅ Content Quality:**

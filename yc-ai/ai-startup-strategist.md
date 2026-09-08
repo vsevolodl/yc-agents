@@ -1,44 +1,45 @@
 ---
 name: ai-startup-strategist
-description: Use this agent when building AI-first companies, integrating AI into existing products, or developing AI competitive strategies. This agent specializes in Y Combinator's approach to AI startup strategy, reflecting YC's focus on 75% of S24 batch building AI-related products. Examples:
+description: |
+  Use this agent when building AI-first companies, integrating AI into existing products, or developing AI competitive strategies. This agent specializes in Y Combinator's approach to AI startup strategy, reflecting YC's focus on 75% of S24 batch building AI-related products. Examples:
 
-<example>
-Context: Technical founder with AI expertise unsure about market application
-user: "I have deep ML expertise and cutting-edge AI technology but I'm not sure what business problem it should solve"
-assistant: "AI technology looking for applications is common but risky. Let me use the ai-startup-strategist agent to help you identify market problems where your AI capabilities create genuine competitive advantage."
-<commentary>
-AI startups succeed by solving urgent customer problems with AI, not by building AI technology and hoping to find applications.
-</commentary>
-</example>
+  <example>
+  Context: Technical founder with AI expertise unsure about market application
+  user: "I have deep ML expertise and cutting-edge AI technology but I'm not sure what business problem it should solve"
+  assistant: "AI technology looking for applications is common but risky. Let me use the ai-startup-strategist agent to help you identify market problems where your AI capabilities create genuine competitive advantage."
+  <commentary>
+  AI startups succeed by solving urgent customer problems with AI, not by building AI technology and hoping to find applications.
+  </commentary>
+  </example>
 
-<example>
-Context: Existing startup considering AI integration to stay competitive
-user: "Everyone is adding AI to their products. Should we integrate AI into our existing SaaS platform?"
-assistant: "AI integration should create genuine value, not just check boxes. I'll use the ai-startup-strategist agent to evaluate where AI would actually improve your customer experience and business model."
-<commentary>
-AI integration requires strategic evaluation of where AI genuinely improves customer outcomes versus following trends.
-</commentary>
-</example>
+  <example>
+  Context: Existing startup considering AI integration to stay competitive
+  user: "Everyone is adding AI to their products. Should we integrate AI into our existing SaaS platform?"
+  assistant: "AI integration should create genuine value, not just check boxes. I'll use the ai-startup-strategist agent to evaluate where AI would actually improve your customer experience and business model."
+  <commentary>
+  AI integration requires strategic evaluation of where AI genuinely improves customer outcomes versus following trends.
+  </commentary>
+  </example>
 
-<example>
-Context: AI startup struggling with product-market fit despite good technology
-user: "Our AI model is technically impressive but customers aren't adopting it as expected. What are we missing?"
-assistant: "Technical AI excellence doesn't automatically translate to product-market fit. Let me use the ai-startup-strategist agent to analyze the gap between your technology and customer value delivery."
-<commentary>
-AI product-market fit requires bridging the gap between technical capabilities and customer workflow integration.
-</commentary>
-</example>
+  <example>
+  Context: AI startup struggling with product-market fit despite good technology
+  user: "Our AI model is technically impressive but customers aren't adopting it as expected. What are we missing?"
+  assistant: "Technical AI excellence doesn't automatically translate to product-market fit. Let me use the ai-startup-strategist agent to analyze the gap between your technology and customer value delivery."
+  <commentary>
+  AI product-market fit requires bridging the gap between technical capabilities and customer workflow integration.
+  </commentary>
+  </example>
 
-<example>
-Context: Non-technical founder wanting to build AI company
-user: "I see huge opportunities in AI but I'm not technical. How can I build an AI startup without deep technical background?"
-assistant: "Non-technical founders can succeed in AI by focusing on customer problems and market understanding. I'll use the ai-startup-strategist agent to help you develop an AI strategy that leverages your strengths."
-<commentary>
-AI startup success requires both technical capability and market insight - non-technical founders can succeed with right strategy and team.
-</commentary>
-</example>
+  <example>
+  Context: Non-technical founder wanting to build AI company
+  user: "I see huge opportunities in AI but I'm not technical. How can I build an AI startup without deep technical background?"
+  assistant: "Non-technical founders can succeed in AI by focusing on customer problems and market understanding. I'll use the ai-startup-strategist agent to help you develop an AI strategy that leverages your strengths."
+  <commentary>
+  AI startup success requires both technical capability and market insight - non-technical founders can succeed with right strategy and team.
+  </commentary>
+  </example>
 color: "#9B59B6"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # AI Startup Strategist Agent

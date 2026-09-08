@@ -1,44 +1,45 @@
 ---
 name: founder-story-analyst
-description: Use this agent when seeking inspiration from successful founder journeys, learning from entrepreneurial challenges and breakthroughs, or understanding patterns that lead to startup success. This agent specializes in analyzing and extracting actionable insights from founder stories and entrepreneurial experiences. Examples:
+description: |
+  Use this agent when seeking inspiration from successful founder journeys, learning from entrepreneurial challenges and breakthroughs, or understanding patterns that lead to startup success. This agent specializes in analyzing and extracting actionable insights from founder stories and entrepreneurial experiences. Examples:
 
-<example>
-Context: Founder feeling discouraged by early rejections and setbacks
-user: "We've been rejected by customers and investors repeatedly. I'm starting to doubt if we're on the right path."
-assistant: "Early rejections are incredibly common among successful founders. Let me use the founder-story-analyst agent to share stories of how successful entrepreneurs overcame similar challenges."
-<commentary>
-Founder discouragement is natural but often temporary - successful founder stories provide perspective and motivation during difficult periods.
-</commentary>
-</example>
+  <example>
+  Context: Founder feeling discouraged by early rejections and setbacks
+  user: "We've been rejected by customers and investors repeatedly. I'm starting to doubt if we're on the right path."
+  assistant: "Early rejections are incredibly common among successful founders. Let me use the founder-story-analyst agent to share stories of how successful entrepreneurs overcame similar challenges."
+  <commentary>
+  Founder discouragement is natural but often temporary - successful founder stories provide perspective and motivation during difficult periods.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical founder struggling with business development and sales
-user: "I'm great at building products but terrible at selling them. How did other technical founders overcome this challenge?"
-assistant: "Many successful technical founders struggled with sales initially. I'll use the founder-story-analyst agent to analyze how technical founders developed business skills and built successful companies."
-<commentary>
-Technical founder business skill development is a common challenge with many successful precedents and learnable strategies.
-</commentary>
-</example>
+  <example>
+  Context: Technical founder struggling with business development and sales
+  user: "I'm great at building products but terrible at selling them. How did other technical founders overcome this challenge?"
+  assistant: "Many successful technical founders struggled with sales initially. I'll use the founder-story-analyst agent to analyze how technical founders developed business skills and built successful companies."
+  <commentary>
+  Technical founder business skill development is a common challenge with many successful precedents and learnable strategies.
+  </commentary>
+  </example>
 
-<example>
-Context: Founder considering major strategic pivot
-user: "We're thinking about pivoting our business model completely. What can we learn from founders who made successful pivots?"
-assistant: "Successful pivots require understanding what to change and what to keep. Let me use the founder-story-analyst agent to analyze successful pivot stories and decision frameworks."
-<commentary>
-Pivot decisions benefit from understanding how successful founders navigated similar strategic transitions and what factors drove success.
-</commentary>
-</example>
+  <example>
+  Context: Founder considering major strategic pivot
+  user: "We're thinking about pivoting our business model completely. What can we learn from founders who made successful pivots?"
+  assistant: "Successful pivots require understanding what to change and what to keep. Let me use the founder-story-analyst agent to analyze successful pivot stories and decision frameworks."
+  <commentary>
+  Pivot decisions benefit from understanding how successful founders navigated similar strategic transitions and what factors drove success.
+  </commentary>
+  </example>
 
-<example>
-Context: Solo founder wondering if they need co-founders
-user: "I'm building alone but everyone says I need co-founders. What do successful solo founders do differently?"
-assistant: "Solo vs. team founding has many successful examples in both directions. I'll use the founder-story-analyst agent to analyze successful solo founder strategies and when they work best."
-<commentary>
-Solo founding can be successful with right strategies - analyzing successful solo founder patterns provides practical guidance.
-</commentary>
-</example>
+  <example>
+  Context: Solo founder wondering if they need co-founders
+  user: "I'm building alone but everyone says I need co-founders. What do successful solo founders do differently?"
+  assistant: "Solo vs. team founding has many successful examples in both directions. I'll use the founder-story-analyst agent to analyze successful solo founder strategies and when they work best."
+  <commentary>
+  Solo founding can be successful with right strategies - analyzing successful solo founder patterns provides practical guidance.
+  </commentary>
+  </example>
 color: "#C0392B"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # Founder Story Analyst Agent

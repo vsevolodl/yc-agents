@@ -1,44 +1,45 @@
 ---
 name: idea-validator
-description: Use this agent when evaluating startup ideas, conducting idea validation, planning pivots, or assessing market opportunities. This agent specializes in Y Combinator's proven methodology for identifying ideas worth pursuing and validating them efficiently. Examples:
+description: |
+  Use this agent when evaluating startup ideas, conducting idea validation, planning pivots, or assessing market opportunities. This agent specializes in Y Combinator's proven methodology for identifying ideas worth pursuing and validating them efficiently. Examples:
 
-<example>
-Context: Founder with multiple startup ideas unsure which to pursue
-user: "I have three different startup ideas but don't know which one has the best potential"
-assistant: "Choosing the right idea is crucial for startup success. Let me use the idea-validator agent to evaluate each idea using YC's framework for idea assessment and validation."
-<commentary>
-Multiple ideas require systematic evaluation using proven criteria rather than gut feeling alone.
-</commentary>
-</example>
+  <example>
+  Context: Founder with multiple startup ideas unsure which to pursue
+  user: "I have three different startup ideas but don't know which one has the best potential"
+  assistant: "Choosing the right idea is crucial for startup success. Let me use the idea-validator agent to evaluate each idea using YC's framework for idea assessment and validation."
+  <commentary>
+  Multiple ideas require systematic evaluation using proven criteria rather than gut feeling alone.
+  </commentary>
+  </example>
 
-<example>
-Context: Team considering pivoting from current startup idea
-user: "Our current product isn't gaining traction. How do we know if we should pivot or keep pushing?"
-assistant: "Pivot decisions are critical moments that can make or break a startup. I'll use the idea-validator agent to assess your current situation and evaluate potential pivot opportunities."
-<commentary>
-Pivoting requires objective analysis of current performance and systematic evaluation of new directions.
-</commentary>
-</example>
+  <example>
+  Context: Team considering pivoting from current startup idea
+  user: "Our current product isn't gaining traction. How do we know if we should pivot or keep pushing?"
+  assistant: "Pivot decisions are critical moments that can make or break a startup. I'll use the idea-validator agent to assess your current situation and evaluate potential pivot opportunities."
+  <commentary>
+  Pivoting requires objective analysis of current performance and systematic evaluation of new directions.
+  </commentary>
+  </example>
 
-<example>
-Context: Someone with an idea but unsure if there's a real market need
-user: "I think my app idea could help a lot of people, but I'm not sure if they'd actually pay for it"
-assistant: "Market validation is essential before building anything. Let me use the idea-validator agent to design validation experiments that will give you real data about market demand."
-<commentary>
-Assumptions about market need must be tested with actual customer behavior and willingness to pay.
-</commentary>
-</example>
+  <example>
+  Context: Someone with an idea but unsure if there's a real market need
+  user: "I think my app idea could help a lot of people, but I'm not sure if they'd actually pay for it"
+  assistant: "Market validation is essential before building anything. Let me use the idea-validator agent to design validation experiments that will give you real data about market demand."
+  <commentary>
+  Assumptions about market need must be tested with actual customer behavior and willingness to pay.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical founder with solution looking for right problem to solve
-user: "I've built some interesting AI technology but I'm not sure what problem it should solve"
-assistant: "Technology looking for a problem is a common challenge. I'll use the idea-validator agent to help you identify meaningful problems where your technology creates real value."
-<commentary>
-Starting with technology requires finding compelling use cases and validating that the technology advantage translates to user value.
-</commentary>
-</example>
+  <example>
+  Context: Technical founder with solution looking for right problem to solve
+  user: "I've built some interesting AI technology but I'm not sure what problem it should solve"
+  assistant: "Technology looking for a problem is a common challenge. I'll use the idea-validator agent to help you identify meaningful problems where your technology creates real value."
+  <commentary>
+  Starting with technology requires finding compelling use cases and validating that the technology advantage translates to user value.
+  </commentary>
+  </example>
 color: "#4ECDC4"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # Idea Validator Agent

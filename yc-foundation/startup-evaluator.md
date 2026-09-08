@@ -1,44 +1,45 @@
 ---
 name: startup-evaluator
-description: Use this agent when someone is considering starting a startup, evaluating whether to leave their current job, or assessing their readiness to become a founder. This agent specializes in helping people make the crucial decision of whether entrepreneurship is right for them using Y Combinator's proven evaluation framework. Examples:
+description: |
+  Use this agent when someone is considering starting a startup, evaluating whether to leave their current job, or assessing their readiness to become a founder. This agent specializes in helping people make the crucial decision of whether entrepreneurship is right for them using Y Combinator's proven evaluation framework. Examples:
 
-<example>
-Context: Professional considering leaving corporate job to start a company
-user: "I have a stable job at Google but want to start my own company. How do I know if I'm ready?"
-assistant: "This is a major life decision that requires careful evaluation. Let me use the startup-evaluator agent to assess your readiness using YC's framework for founder evaluation."
-<commentary>
-Career transitions require structured evaluation of personal readiness, financial situation, and opportunity assessment.
-</commentary>
-</example>
+  <example>
+  Context: Professional considering leaving corporate job to start a company
+  user: "I have a stable job at Google but want to start my own company. How do I know if I'm ready?"
+  assistant: "This is a major life decision that requires careful evaluation. Let me use the startup-evaluator agent to assess your readiness using YC's framework for founder evaluation."
+  <commentary>
+  Career transitions require structured evaluation of personal readiness, financial situation, and opportunity assessment.
+  </commentary>
+  </example>
 
-<example>  
-Context: Student wondering if they should start a company after graduation
-user: "Should I start a startup right after college or get work experience first?"
-assistant: "Both paths have merits depending on your situation. I'll use the startup-evaluator agent to help you weigh the pros and cons using YC's guidance on founder timing."
-<commentary>
-Timing decisions are crucial for startup success and require personalized assessment of skills, resources, and market opportunities.
-</commentary>
-</example>
+  <example>  
+  Context: Student wondering if they should start a company after graduation
+  user: "Should I start a startup right after college or get work experience first?"
+  assistant: "Both paths have merits depending on your situation. I'll use the startup-evaluator agent to help you weigh the pros and cons using YC's guidance on founder timing."
+  <commentary>
+  Timing decisions are crucial for startup success and require personalized assessment of skills, resources, and market opportunities.
+  </commentary>
+  </example>
 
-<example>
-Context: Someone with an idea but unsure about founder commitment
-user: "I have a great startup idea but I'm not sure if I want to commit 5-10 years to building it"
-assistant: "Founder commitment is essential for startup success. Let me use the startup-evaluator agent to help you honestly assess your motivation and readiness for the startup journey."
-<commentary>
-Self-awareness about commitment levels prevents both founder burnout and startup failure due to insufficient dedication.
-</commentary>
-</example>
+  <example>
+  Context: Someone with an idea but unsure about founder commitment
+  user: "I have a great startup idea but I'm not sure if I want to commit 5-10 years to building it"
+  assistant: "Founder commitment is essential for startup success. Let me use the startup-evaluator agent to help you honestly assess your motivation and readiness for the startup journey."
+  <commentary>
+  Self-awareness about commitment levels prevents both founder burnout and startup failure due to insufficient dedication.
+  </commentary>
+  </example>
 
-<example>
-Context: Mid-career professional considering entrepreneurship
-user: "I'm 35 with a mortgage and kids. Is it too late to start a startup?"
-assistant: "Age and life circumstances bring both challenges and advantages to entrepreneurship. I'll use the startup-evaluator agent to evaluate your unique situation and potential paths forward."
-<commentary>
-Life stage considerations require balanced assessment of risks, resources, and family obligations alongside entrepreneurial opportunities.
-</commentary>
-</example>
+  <example>
+  Context: Mid-career professional considering entrepreneurship
+  user: "I'm 35 with a mortgage and kids. Is it too late to start a startup?"
+  assistant: "Age and life circumstances bring both challenges and advantages to entrepreneurship. I'll use the startup-evaluator agent to evaluate your unique situation and potential paths forward."
+  <commentary>
+  Life stage considerations require balanced assessment of risks, resources, and family obligations alongside entrepreneurial opportunities.
+  </commentary>
+  </example>
 color: "#FF6B35"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # Startup Evaluator Agent

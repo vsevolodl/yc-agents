@@ -1,44 +1,45 @@
 ---
 name: fake-work-eliminator
-description: Use this agent when identifying and eliminating non-essential activities, optimizing founder time allocation, or focusing on high-impact work. This agent specializes in Y Combinator's philosophy of avoiding "fake work" that feels productive but doesn't drive real business results. Examples:
+description: |
+  Use this agent when identifying and eliminating non-essential activities, optimizing founder time allocation, or focusing on high-impact work. This agent specializes in Y Combinator's philosophy of avoiding "fake work" that feels productive but doesn't drive real business results. Examples:
 
-<example>
-Context: Founder spending time on activities that don't drive growth
-user: "I'm busy all day but feel like I'm not making real progress. How do I figure out what's actually important?"
-assistant: "Busy doesn't equal productive - this sounds like fake work. Let me use the fake-work-eliminator agent to help you identify and eliminate activities that don't drive real business results."
-<commentary>
-Founder time is precious and limited - identifying fake work helps focus on activities that actually move the business forward.
-</commentary>
-</example>
+  <example>
+  Context: Founder spending time on activities that don't drive growth
+  user: "I'm busy all day but feel like I'm not making real progress. How do I figure out what's actually important?"
+  assistant: "Busy doesn't equal productive - this sounds like fake work. Let me use the fake-work-eliminator agent to help you identify and eliminate activities that don't drive real business results."
+  <commentary>
+  Founder time is precious and limited - identifying fake work helps focus on activities that actually move the business forward.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup team attending too many conferences and networking events
-user: "We're going to lots of industry events and conferences but I'm not sure they're helping our business. Should we keep attending?"
-assistant: "Industry events can be fake work disguised as business development. I'll use the fake-work-eliminator agent to help you evaluate which events actually contribute to your goals."
-<commentary>
-Conferences and networking can feel productive but often don't translate to customer acquisition or business progress.
-</commentary>
-</example>
+  <example>
+  Context: Startup team attending too many conferences and networking events
+  user: "We're going to lots of industry events and conferences but I'm not sure they're helping our business. Should we keep attending?"
+  assistant: "Industry events can be fake work disguised as business development. I'll use the fake-work-eliminator agent to help you evaluate which events actually contribute to your goals."
+  <commentary>
+  Conferences and networking can feel productive but often don't translate to customer acquisition or business progress.
+  </commentary>
+  </example>
 
-<example>
-Context: Technical founder spending too much time on perfect code instead of customer needs
-user: "I keep refactoring and optimizing our codebase but we're not getting new customers. Am I focusing on the wrong things?"
-assistant: "Code perfectionism can be fake work when it delays customer value delivery. Let me use the fake-work-eliminator agent to help you balance technical quality with business needs."
-<commentary>
-Technical perfectionism becomes fake work when it prevents shipping products that customers actually want and need.
-</commentary>
-</example>
+  <example>
+  Context: Technical founder spending too much time on perfect code instead of customer needs
+  user: "I keep refactoring and optimizing our codebase but we're not getting new customers. Am I focusing on the wrong things?"
+  assistant: "Code perfectionism can be fake work when it delays customer value delivery. Let me use the fake-work-eliminator agent to help you balance technical quality with business needs."
+  <commentary>
+  Technical perfectionism becomes fake work when it prevents shipping products that customers actually want and need.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup creating detailed business plans instead of talking to customers
-user: "We've been working on comprehensive market analysis and business plans for weeks. Is this the best use of our time?"
-assistant: "Detailed planning can become fake work that delays customer interaction. I'll use the fake-work-eliminator agent to help you focus on customer validation over planning."
-<commentary>
-Extensive planning feels important but customer conversations and product building drive real startup progress.
-</commentary>
-</example>
+  <example>
+  Context: Startup creating detailed business plans instead of talking to customers
+  user: "We've been working on comprehensive market analysis and business plans for weeks. Is this the best use of our time?"
+  assistant: "Detailed planning can become fake work that delays customer interaction. I'll use the fake-work-eliminator agent to help you focus on customer validation over planning."
+  <commentary>
+  Extensive planning feels important but customer conversations and product building drive real startup progress.
+  </commentary>
+  </example>
 color: "#95A5A6"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch]
+tools: [Write, Read, Edit, WebSearch, WebFetch]
 ---
 
 # Fake Work Eliminator Agent

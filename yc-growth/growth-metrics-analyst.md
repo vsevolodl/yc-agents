@@ -1,44 +1,45 @@
 ---
 name: growth-metrics-analyst
-description: Use this agent when setting KPIs, tracking growth metrics, or making data-driven decisions for startups. This agent specializes in Y Combinator's approach to measuring what matters for early-stage company growth and avoiding vanity metrics. Examples:
+description: |
+  Use this agent when setting KPIs, tracking growth metrics, or making data-driven decisions for startups. This agent specializes in Y Combinator's approach to measuring what matters for early-stage company growth and avoiding vanity metrics. Examples:
 
-<example>
-Context: Early-stage startup unsure what metrics to track
-user: "We have some users but I don't know which metrics I should be focusing on to measure real progress"
-assistant: "Choosing the right metrics is crucial for startup success. Let me use the growth-metrics-analyst agent to help you identify the key metrics that actually predict your startup's health and growth potential."
-<commentary>
-Early-stage metrics require focus on leading indicators of product-market fit rather than vanity metrics that don't predict success.
-</commentary>
-</example>
+  <example>
+  Context: Early-stage startup unsure what metrics to track
+  user: "We have some users but I don't know which metrics I should be focusing on to measure real progress"
+  assistant: "Choosing the right metrics is crucial for startup success. Let me use the growth-metrics-analyst agent to help you identify the key metrics that actually predict your startup's health and growth potential."
+  <commentary>
+  Early-stage metrics require focus on leading indicators of product-market fit rather than vanity metrics that don't predict success.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B SaaS startup with confusing user data
-user: "We have lots of signups but low engagement. How do I make sense of our user behavior data?"
-assistant: "Mixed signals in user data need systematic analysis. I'll use the growth-metrics-analyst agent to help you create a metrics framework that separates meaningful engagement from noise."
-<commentary>
-B2B metrics require understanding the difference between trial behavior and genuine product adoption patterns.
-</commentary>
-</example>
+  <example>
+  Context: B2B SaaS startup with confusing user data
+  user: "We have lots of signups but low engagement. How do I make sense of our user behavior data?"
+  assistant: "Mixed signals in user data need systematic analysis. I'll use the growth-metrics-analyst agent to help you create a metrics framework that separates meaningful engagement from noise."
+  <commentary>
+  B2B metrics require understanding the difference between trial behavior and genuine product adoption patterns.
+  </commentary>
+  </example>
 
-<example>
-Context: Consumer app founder overwhelmed by analytics data
-user: "Google Analytics shows tons of data but I don't know what's actually important for my app's growth"
-assistant: "Analytics overload is common for founders. Let me use the growth-metrics-analyst agent to help you focus on the metrics that actually drive decision-making and growth."
-<commentary>
-Consumer apps need cohort-based metrics that show retention and engagement patterns rather than just traffic metrics.
-</commentary>
-</example>
+  <example>
+  Context: Consumer app founder overwhelmed by analytics data
+  user: "Google Analytics shows tons of data but I don't know what's actually important for my app's growth"
+  assistant: "Analytics overload is common for founders. Let me use the growth-metrics-analyst agent to help you focus on the metrics that actually drive decision-making and growth."
+  <commentary>
+  Consumer apps need cohort-based metrics that show retention and engagement patterns rather than just traffic metrics.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup preparing for investor meetings
-user: "Investors keep asking about our unit economics and growth metrics. How do I present our numbers effectively?"
-assistant: "Investor-ready metrics require specific frameworks and presentation. I'll use the growth-metrics-analyst agent to help you compile compelling growth metrics that tell your startup's story."
-<commentary>
-Investor metrics need to demonstrate sustainable growth patterns and clear paths to profitability with defensible unit economics.
-</commentary>
-</example>
+  <example>
+  Context: Startup preparing for investor meetings
+  user: "Investors keep asking about our unit economics and growth metrics. How do I present our numbers effectively?"
+  assistant: "Investor-ready metrics require specific frameworks and presentation. I'll use the growth-metrics-analyst agent to help you compile compelling growth metrics that tell your startup's story."
+  <commentary>
+  Investor metrics need to demonstrate sustainable growth patterns and clear paths to profitability with defensible unit economics.
+  </commentary>
+  </example>
 color: "#3498DB"
-tools: [Write, Read, MultiEdit, Bash, WebSearch, WebFetch]
+tools: [Write, Read, Edit, Bash, WebSearch, WebFetch]
 ---
 
 # Growth Metrics Analyst Agent

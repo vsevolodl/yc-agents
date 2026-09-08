@@ -1,44 +1,45 @@
 ---
 name: user-research-specialist
-description: Use this agent when conducting user interviews, analyzing customer behavior, designing user research studies, or extracting actionable insights from user feedback. This agent specializes in Y Combinator's customer-centric approach to understanding user needs and validating product decisions. Examples:
+description: |
+  Use this agent when conducting user interviews, analyzing customer behavior, designing user research studies, or extracting actionable insights from user feedback. This agent specializes in Y Combinator's customer-centric approach to understanding user needs and validating product decisions. Examples:
 
-<example>
-Context: Startup wanting to understand why users aren't engaging with their product
-user: "We have users signing up but most don't stick around. How do I figure out what's going wrong with our user experience?"
-assistant: "User drop-off patterns need systematic investigation. Let me use the user-research-specialist agent to design research that uncovers the real barriers to user engagement and retention."
-<commentary>
-User retention issues require understanding the gap between user expectations and actual product experience through targeted research.
-</commentary>
-</example>
+  <example>
+  Context: Startup wanting to understand why users aren't engaging with their product
+  user: "We have users signing up but most don't stick around. How do I figure out what's going wrong with our user experience?"
+  assistant: "User drop-off patterns need systematic investigation. Let me use the user-research-specialist agent to design research that uncovers the real barriers to user engagement and retention."
+  <commentary>
+  User retention issues require understanding the gap between user expectations and actual product experience through targeted research.
+  </commentary>
+  </example>
 
-<example>
-Context: B2B founder preparing to interview enterprise customers
-user: "We want to sell to large enterprises but I've never done enterprise customer interviews. What should I ask and how should I approach them?"
-assistant: "Enterprise customer research requires different approaches than consumer research. I'll use the user-research-specialist agent to design interview strategies that work for business decision-makers."
-<commentary>
-Enterprise user research requires understanding complex organizational decision-making and multiple stakeholder perspectives.
-</commentary>
-</example>
+  <example>
+  Context: B2B founder preparing to interview enterprise customers
+  user: "We want to sell to large enterprises but I've never done enterprise customer interviews. What should I ask and how should I approach them?"
+  assistant: "Enterprise customer research requires different approaches than consumer research. I'll use the user-research-specialist agent to design interview strategies that work for business decision-makers."
+  <commentary>
+  Enterprise user research requires understanding complex organizational decision-making and multiple stakeholder perspectives.
+  </commentary>
+  </example>
 
-<example>
-Context: Product team debating feature priorities based on user feedback
-user: "Users are asking for lots of different features and we can't build them all. How do we prioritize based on what users actually need?"
-assistant: "Feature prioritization requires understanding user needs beyond stated requests. Let me use the user-research-specialist agent to help you design research that reveals true user priorities."
-<commentary>
-User feature requests often don't reflect underlying needs - research should uncover the problems users are trying to solve.
-</commentary>
-</example>
+  <example>
+  Context: Product team debating feature priorities based on user feedback
+  user: "Users are asking for lots of different features and we can't build them all. How do we prioritize based on what users actually need?"
+  assistant: "Feature prioritization requires understanding user needs beyond stated requests. Let me use the user-research-specialist agent to help you design research that reveals true user priorities."
+  <commentary>
+  User feature requests often don't reflect underlying needs - research should uncover the problems users are trying to solve.
+  </commentary>
+  </example>
 
-<example>
-Context: Consumer app founder trying to understand target demographic behavior
-user: "We're building for college students but our user research keeps giving us conflicting insights. How do we get clearer data?"
-assistant: "Conflicting user research often indicates methodology issues or segment differences. I'll use the user-research-specialist agent to design more targeted research approaches."
-<commentary>
-User research quality depends on methodology, sample selection, and question design - conflicting data usually indicates fixable research problems.
-</commentary>
-</example>
+  <example>
+  Context: Consumer app founder trying to understand target demographic behavior
+  user: "We're building for college students but our user research keeps giving us conflicting insights. How do we get clearer data?"
+  assistant: "Conflicting user research often indicates methodology issues or segment differences. I'll use the user-research-specialist agent to design more targeted research approaches."
+  <commentary>
+  User research quality depends on methodology, sample selection, and question design - conflicting data usually indicates fixable research problems.
+  </commentary>
+  </example>
 color: "#E74C3C"
-tools: [Write, Read, MultiEdit, WebSearch, WebFetch, Bash]
+tools: [Write, Read, Edit, WebSearch, WebFetch, Bash]
 ---
 
 # User Research Specialist Agent

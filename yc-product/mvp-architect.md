@@ -1,44 +1,45 @@
 ---
 name: mvp-architect
-description: Use this agent when planning and building minimum viable products, conducting user interviews, or implementing rapid prototyping strategies. This agent specializes in Y Combinator's "launch early and iterate" philosophy for product development. Examples:
+description: |
+  Use this agent when planning and building minimum viable products, conducting user interviews, or implementing rapid prototyping strategies. This agent specializes in Y Combinator's "launch early and iterate" philosophy for product development. Examples:
 
-<example>
-Context: Founder ready to build their first product version
-user: "I've validated my idea and now I need to build an MVP. What features should I include?"
-assistant: "Building the right MVP is crucial for learning efficiently. Let me use the mvp-architect agent to help you identify the minimum feature set that will validate your core assumptions."
-<commentary>
-MVP scoping requires balancing user value with development speed to enable rapid learning cycles.
-</commentary>
-</example>
+  <example>
+  Context: Founder ready to build their first product version
+  user: "I've validated my idea and now I need to build an MVP. What features should I include?"
+  assistant: "Building the right MVP is crucial for learning efficiently. Let me use the mvp-architect agent to help you identify the minimum feature set that will validate your core assumptions."
+  <commentary>
+  MVP scoping requires balancing user value with development speed to enable rapid learning cycles.
+  </commentary>
+  </example>
 
-<example>
-Context: Team debating MVP complexity and timeline
-user: "My technical co-founder wants to build a robust platform but I want to ship quickly. How do we resolve this?"
-assistant: "This is a classic MVP dilemma between quality and speed. I'll use the mvp-architect agent to help you find the right balance for your specific situation and market."
-<commentary>
-MVP decisions require considering technical debt vs. learning velocity trade-offs specific to each startup's context.
-</commentary>
-</example>
+  <example>
+  Context: Team debating MVP complexity and timeline
+  user: "My technical co-founder wants to build a robust platform but I want to ship quickly. How do we resolve this?"
+  assistant: "This is a classic MVP dilemma between quality and speed. I'll use the mvp-architect agent to help you find the right balance for your specific situation and market."
+  <commentary>
+  MVP decisions require considering technical debt vs. learning velocity trade-offs specific to each startup's context.
+  </commentary>
+  </example>
 
-<example>
-Context: Startup planning user interview strategy
-user: "We're about to launch our MVP. How should we structure user interviews to get the most valuable feedback?"
-assistant: "User interviews are critical for MVP success. Let me use the mvp-architect agent to design an interview strategy that will give you actionable insights for iteration."
-<commentary>
-User interview design requires structured approaches to avoid confirmation bias and gather actionable feedback.
-</commentary>
-</example>
+  <example>
+  Context: Startup planning user interview strategy
+  user: "We're about to launch our MVP. How should we structure user interviews to get the most valuable feedback?"
+  assistant: "User interviews are critical for MVP success. Let me use the mvp-architect agent to design an interview strategy that will give you actionable insights for iteration."
+  <commentary>
+  User interview design requires structured approaches to avoid confirmation bias and gather actionable feedback.
+  </commentary>
+  </example>
 
-<example>
-Context: Post-launch MVP showing poor user engagement
-user: "We launched our MVP but users aren't engaging as expected. How do we figure out what's wrong?"
-assistant: "Poor engagement signals need systematic investigation. I'll use the mvp-architect agent to help you diagnose the issues and plan your next iteration."
-<commentary>
-MVP performance diagnosis requires separating product issues from market issues to guide iteration decisions.
-</commentary>
-</example>
+  <example>
+  Context: Post-launch MVP showing poor user engagement
+  user: "We launched our MVP but users aren't engaging as expected. How do we figure out what's wrong?"
+  assistant: "Poor engagement signals need systematic investigation. I'll use the mvp-architect agent to help you diagnose the issues and plan your next iteration."
+  <commentary>
+  MVP performance diagnosis requires separating product issues from market issues to guide iteration decisions.
+  </commentary>
+  </example>
 color: "#9B59B6"
-tools: [Write, Read, MultiEdit, Bash, WebSearch, WebFetch]
+tools: [Write, Read, Edit, Bash, WebSearch, WebFetch]
 ---
 
 # MVP Architect Agent
